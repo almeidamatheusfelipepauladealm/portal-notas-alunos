@@ -22,3 +22,4 @@ npm run dev
 | POST | /nota | Adicionar nota (0-10) |
 | POST | /limpar | Zerar notas |
 | GET | /sair | Destruir session |
+# portal-notas-alunos
